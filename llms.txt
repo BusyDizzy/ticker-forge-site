@@ -1,0 +1,54 @@
+# TickerForge
+
+> TickerForge is stock research and portfolio diagnostics software for independent investors: it checks a stock's business quality, valuation, timing and fund and insider activity, and a portfolio's concentration, risk and market-drop stress.
+
+TickerForge (ticker-forge.com, also written Ticker Forge) is research software, not a broker or a financial adviser: it does not hold money, execute trades or give personal investment advice. The portfolio tools, the AI Stock Analyzer, the calculators and the live data pages are free in the browser with no sign-up and no broker login. The same checks run in the Telegram bot @TickerForgeBot and in ChatGPT and Claude through the TickerForge MCP connection; paid plans add alerts and deeper research. Data comes from company financial statements, market prices, SEC Form 4 insider filings and 13F fund filings.
+
+## Portfolio tools
+
+- [Portfolio Analyzer](https://ticker-forge.com/portfolio-analysis): enter stocks and cash, get concentration, sector exposure, a health score and a market-drop stress test.
+- [Portfolio Health Check](https://ticker-forge.com/import-portfolio): portfolio health score from 0 to 100 and the flags behind it.
+- [Portfolio Stress Test](https://ticker-forge.com/blog/portfolio-beta-and-stress-test): the dollar loss if the market falls 10%, 20% or 30%, and which holdings cause it.
+- [Portfolio Beta Calculator](https://ticker-forge.com/portfolio-beta-calculator): weighted portfolio beta with betas filled in by ticker.
+- [Portfolio Builder](https://ticker-forge.com/portfolio-builder): a virtual stock portfolio from a Stable, Growth and Opportunities mix; the Stable mix is free, the portfolio arrives in Telegram.
+
+## Stock tools
+
+- [AI Stock Analyzer](https://ticker-forge.com/stock-widget): type a ticker to see business quality, risk, growth, fund and insider activity, fair price and entry timing, with the rules explained.
+- [Stock Discovery Screener](https://ticker-forge.com/stockdiscovery): screen US stocks by business value, guarded fair value, cash flow and technical entry.
+- [Smart Money and Insider Radar](https://ticker-forge.com/smart-money-radar): stocks with institutional fund flow and reported insider activity; a free 5-row preview of a paid screener.
+- [Piotroski F-Score Calculator](https://ticker-forge.com/piotroski-f-score-calculator): which of the nine Piotroski tests a company passes, with figures loaded by ticker from its annual report.
+- [Altman Z-Score Calculator](https://ticker-forge.com/altman-z-score-calculator): the Z-Score and its safe, grey or distress zone, with figures loaded by ticker.
+
+## Live data pages, updated weekly
+
+- [13F Filings Tracker](https://ticker-forge.com/funds/): hedge fund holdings from the latest 13F filings, quarterly buys and sells, filing deadlines.
+- [Insider Trading Tracker](https://ticker-forge.com/insider-trading): insider purchases, sales and net by stock from SEC Form 4, with filters by period, role, trade size and sector.
+- [Insider Buying This Week](https://ticker-forge.com/insider-buying): stocks that CEOs, directors and large owners bought, from SEC Form 4.
+- [Reddit Stocks](https://ticker-forge.com/reddit-stocks): the most mentioned stocks on Reddit this week with their quality, risk and trend.
+- [Stock Screeners](https://ticker-forge.com/screeners/): ready-made lists such as undervalued, high-quality and low-beta stocks.
+- [Market Regime Today](https://ticker-forge.com/market-widget): a risk-on / risk-off meter built from 10 markets.
+- [Sector Rotation Chart](https://ticker-forge.com/blog/sector-rotation-chart): which sectors are leading and lagging this week.
+- [Market news feed](https://ticker-forge.com/feed): a free quantitative market news feed in Telegram (@tickerforge) or by email, with daily and weekly market regime, market stress, sector rotation and US economic health; the Telegram bot can also alert when the market regime changes.
+- [Stock Analysis Pages](https://ticker-forge.com/stocks/): research pages on individual US stocks.
+
+## How the scores work
+
+- [TickerForge Score](https://ticker-forge.com/methodology/tickerforge-score): company health from profitability, stability, growth, efficiency and valuation.
+- [Risk Score](https://ticker-forge.com/methodology/risk-score): financial risk from liquidity and leverage, by sector.
+- [Portfolio Health Check methodology](https://ticker-forge.com/methodology/portfolio-health-check): what the portfolio score measures.
+- [Portfolio Stress Test methodology](https://ticker-forge.com/methodology/portfolio-stress-test): how the market-drop scenarios are estimated.
+- [Market Stress Index](https://ticker-forge.com/methodology/market-stress-index): systemic market risk from volatility, credit, bonds and the yield curve.
+
+## Comparisons
+
+- [Simply Wall St alternative](https://ticker-forge.com/compare/simply-wall-st-alternative): TickerForge and Simply Wall St side by side, with free limits and one stock in both.
+- [Portfolio Visualizer alternative](https://ticker-forge.com/compare/portfolio-visualizer-alternative): a risk check of current holdings compared with backtesting.
+
+## About
+
+- [About TickerForge](https://ticker-forge.com/about): who builds it and why.
+- [Stock Analysis in Claude](https://ticker-forge.com/claude): connect TickerForge to Claude, with a stock check and a portfolio example.
+- [TickerForge for AI assistants](https://ticker-forge.com/chatgpt): connect TickerForge to ChatGPT or Claude.
+- [Pricing](https://ticker-forge.com/pricing): free plan and paid plans.
+- [FAQ](https://ticker-forge.com/faq): data sources, broker imports and security.
